@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-bot",
+  "version": "1.0.0",
+  "description": "CommonJS WhatsApp bot with case commands",
+  "main": "connect.js",
+  "scripts": {
+    "start": "node connect.js"
+  },
+  "dependencies": {
+    "@trashcore/baileys": "latest",
+    "pino": "^8.0.0",
+    "chalk": "^4.1.2",
+    "crypto": "^1.0.1",
+    "dotenv": "^16.3.1",
+    "moment-timezone": "^0.5.45",
+    "human-readable": "^0.2.1",
+    "jimp": "^0.16.13",
+    "@octokit/rest": "^21.1.0",
+    "axios": "^1.6.0"
+  }
+}
